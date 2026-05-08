@@ -64,6 +64,7 @@ The script will:
 2. Open Microsoft Edge and log into Airwave
 3. For each claim:
    - Search via Advanced Search using Claim Year + Claim Number
+   - Read the **Class** value from the search results table (before opening the file)
    - Open the claim file
    - Navigate to Account > List — scrape all booking transactions
    - Navigate to Account > Claim Tax Summary — scrape tax lines
@@ -77,7 +78,7 @@ Data rows start from row 3:
 | Col | Field            | Notes                              |
 |-----|------------------|------------------------------------|
 | A   | Claim number     | Populated on first row of claim only |
-| B   | Claim Type/Code  | Currency code from booking (e.g. AUD) — first row only |
+| B   | Claim Type/Code  | Class value read from the Advanced Search results table (e.g. KK, HH) — first row only |
 | C   | Description      | Transaction type from Airwave      |
 | D   | Amount           | Booking amount                     |
 | E   | GST              | From Claim Tax Summary             |
